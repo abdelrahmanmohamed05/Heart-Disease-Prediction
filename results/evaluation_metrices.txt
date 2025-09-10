@@ -1,0 +1,61 @@
+Random Forest Results: Accuracy:  0.8689
+Classification Report:              precision    recall  f1-score   support
+
+           0       0.84      0.90      0.87        29
+           1       0.90      0.84      0.87        32
+
+    accuracy                           0.87        61
+   macro avg       0.87      0.87      0.87        61
+weighted avg       0.87      0.87      0.87        61
+AUC Score: 0.9418
+
+=========================================================
+
+Decision Tree Results: Accuracy:  0.8689
+Classification Report:              precision    recall  f1-score   support
+
+           0       0.84      0.90      0.87        29
+           1       0.90      0.84      0.87        32
+
+    accuracy                           0.87        61
+   macro avg       0.87      0.87      0.87        61
+weighted avg       0.87      0.87      0.87        61
+AUC Score: 0.7182
+
+==========================================================
+
+Support Vector Machine Results: Accuracy:  0.8689
+Classification Report:              precision    recall  f1-score   support
+
+           0       0.84      0.90      0.87        29
+           1       0.90      0.84      0.87        32
+
+    accuracy                           0.87        61
+   macro avg       0.87      0.87      0.87        61
+weighted avg       0.87      0.87      0.87        61
+AUC Score: 0.9267
+
+===========================================================
+
+Logistic Regression Results: Accuracy:  0.8689
+Classification Report:              precision    recall  f1-score   support
+
+           0       0.84      0.90      0.87        29
+           1       0.90      0.84      0.87        32
+
+    accuracy                           0.87        61
+   macro avg       0.87      0.87      0.87        61
+weighted avg       0.87      0.87      0.87        61
+AUC Score: 0.8976
+
+===========================================================
+
+--- Unsupervised Cluster vs. True Labels ---
+Homogeneity Score:   0.2942
+Adjusted Rand Index: 0.3788
+
+===========================================================
+
+--- Hierarchical Clustering vs. True Labels ---
+Homogeneity Score:   0.2526
+Adjusted Rand Index: 0.3238
